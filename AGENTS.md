@@ -22,6 +22,7 @@
 
 ## Invariants
 
+- Keep raw datasets, test targets, checkpoint weights and generated prediction banks outside Git. Store assets in the local cache or ignored directories. Track their small version manifests and reference score summaries for reproduction.
 - Keep ordered Unicode window IDs, pinned model/revision fields and the `history_sha256` binding identical across stages. Store the final axis in `[0.1, …, 0.9]` order. Reject missing windows, crossing bank columns and silent model substitutions.
 - Test targets and scoring scales are only opened by the scoring step. Never tune a weight, select a model or change a split using a Test metric. A MASE window with zero seasonal scale stays in the test set and contributes to the nine-quantile score.
 - Keep each pool, training source and output root separate. A role called `mixed` uses the official training portions of all five tasks. `source` uses the independent pinned dataset, matched to a target by frequency and horizon.
