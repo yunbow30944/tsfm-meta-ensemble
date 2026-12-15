@@ -1,0 +1,23 @@
+{
+  "gift": {
+    "repo": "Salesforce/GiftEval",
+    "revision": "30841734ac5cfddbd0c3bad6d09d2b6b32becbb0",
+    "files": {
+      "covid_deaths/data-00000-of-00001.arrow": [233144, "867d9fda8f2bead714a4a4878d80c7383164243c5be5c93bb8061cd2e60cfbd1"],
+      "electricity/H/data-00000-of-00001.arrow": [51905744, "0d3146c6291665126efdf87d0fe92356027d911017afaf956c17627d109b628b"],
+      "LOOP_SEATTLE/5T/data-00000-of-00001.arrow": [135824024, "393f3aa3fb7fe37fea92599432a462b63b68734a977ee19efbd50cb9a8b9d928"],
+      "m4_hourly/data-00000-of-00001.arrow": [1504344, "44f0f708d4ab5f8008fb7d656c02b6990752cf8009ea2655f97cb01fadde5bb2"],
+      "solar/10T/data-00000-of-00001.arrow": [28808040, "0cc57e755664a1a2684907b1734e93961dc0ebc3d4a7ebc39fe75187d8a0ac5c"]
+    }
+  },
+  "pretrain": {
+    "repo": "Salesforce/GiftEvalPretrain",
+    "revision": "6830b624de7ed2b3d3e5b85bb6959d81dcc5d874",
+    "files": {
+      "bdg-2_panther/data-00000-of-00001.arrow": [3684768, "34b1cd011dde108be877fd24e264364a669ea62bd9cf39e92d353a3c0f671b14"],
+      "bitcoin_with_missing/data-00000-of-00001.arrow": [329328, "11d61bc2d0db36aa8ffc67876a074900594d50f88e41b8fb93e4855d0ee50304"],
+      "kdd2022/data-00000-of-00001.arrow": [189110448, "01ef4808b8f221b1469b0f9991a24da4f87943d2623b9ec5d1b31eb5c27fea47"],
+      "PEMS03/data-00000-of-00001.arrow": [37540912, "02e0e6f9a317ae0d8588993f6f716c57c3b7609bd370dbb3af67aac6a5336e6b"]
+    }
+  }
+}

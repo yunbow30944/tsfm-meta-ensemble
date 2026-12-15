@@ -1,0 +1,60 @@
+{
+  "models": [
+    {
+      "id": "amazon/chronos-3-large",
+      "revision": "7145d9f8c5e26d06b13dd03a26cb3276e22be9f6",
+      "license": "Apache-2.0"
+    },
+    {
+      "id": "mistralai/Timestral-209M",
+      "revision": "9874d252ab0aae16f7f7c999f98f98d6ad7d8365",
+      "license": "Modified MIT",
+      "use_condition": "Confirm the company's or employer's preceding-month global consolidated revenue does not exceed USD 20 million, or obtain separate permission. The published clause has no explicit academic-research exception."
+    },
+    {
+      "id": "tomcupr/Zitra-Core-3.5",
+      "revision": "08916dc99abaca2e96d09dcedc99a242bfe6d584",
+      "license": "Apache-2.0"
+    },
+    {
+      "id": "theforecastingcompany/t0-gamma",
+      "revision": "e08aee083778f1f32da4974c0a34276776a35c52",
+      "selected_revision": "fef67abad3eed4f227c7b536a6e8ee4e9ab1080d",
+      "license": "Apache-2.0"
+    },
+    {
+      "id": "google/timesfm-3.0-pytorch",
+      "revision": "297aa8f81ab7e152fa70c00de64e2da596d50572",
+      "license": "TimesFM Non-Commercial License v1.0",
+      "use_condition": "Internal noncommercial, nonproduction research; do not assume permission to redistribute original weights or derived artifacts."
+    },
+    {
+      "id": "abel-lab/Simons-297M",
+      "revision": "335dc22e4ce26ca0a8bc567de9e93dbb1bd2ce3a",
+      "selected_revision": "0a888f99c999740f85e6437915b0a5055eb99ed7",
+      "license": "OpenMDW-1.1"
+    },
+    {
+      "id": "Tafsut-FM/tafsut-gift",
+      "revision": "933abb720d56475cd25e4abafec625aaf79b3435",
+      "license": "MIT"
+    },
+    {
+      "id": "Datadog/Toto-2.0-2.5B-FT",
+      "revision": "b4f030fb09ba0fe3f61dd11cf730539bda568eb1",
+      "license": "Apache-2.0",
+      "training_contact": "The author's fine-tuning recipe contains 15% GIFT-Eval official training split and 45% GIFT-Eval pretraining sources. This pool is not a strict unseen-benchmark zero-shot pool.",
+      "use_condition": "The author positions FT as a benchmark-reproduction checkpoint and recommends the base model for general deployment. This selection concerns benchmark-focused research, not a general-deployment recommendation."
+    },
+    {
+      "id": "anishsaha/iAmTime-base-forecast",
+      "revision": "05d3b6f2469945e4da13a5f6d831ce9f9102077e",
+      "license": "Apache-2.0"
+    },
+    {
+      "id": "NX-AI/TiRex-2-gifteval-pretrain",
+      "revision": "54f88ac06ccfba9fe3e727aa8856b39775481f0f",
+      "license": "Apache-2.0"
+    }
+  ]
+}

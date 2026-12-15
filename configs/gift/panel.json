@@ -1,0 +1,122 @@
+{
+  "history_cap": 512,
+  "item_lists": {
+    "loop_seattle": [
+      "0", "1", "2", "3", "4", "5", "6", "7", "8", "9", "10", "11", "12", "13", "14", "15", "16", "17", "18", "19",
+      "20", "21", "22", "23", "24", "25", "26", "27", "28", "30", "31", "32", "33", "34", "35", "36", "37", "38", "39", "41",
+      "42", "43", "44", "45", "46", "47", "48", "49", "50", "51", "52", "53", "54", "55", "56", "57", "58", "59", "60", "61",
+      "62", "63", "64", "65", "66", "67", "68", "69", "70", "71", "72", "73", "74", "75", "76", "78", "79", "80", "81", "82",
+      "83", "84", "85", "86", "87", "88", "89", "92", "93", "94", "95", "96", "97", "98", "99", "100", "101", "102", "103", "104",
+      "105", "106", "107", "108", "109", "110", "111", "112", "113", "114", "115", "116", "90", "117", "118", "119", "121", "122", "123", "124",
+      "125", "126", "127", "130", "131", "132", "133", "134", "135", "136", "137", "138", "139", "140", "141", "142", "143", "144", "145", "146",
+      "148", "149", "150", "151", "152", "153", "154", "155", "156", "157", "128", "158", "159", "160", "162", "163", "164", "165", "166", "167",
+      "168", "169", "170", "171", "172", "173", "174", "175", "176", "177", "178", "179", "180", "181", "182", "183", "184", "185", "186", "187",
+      "188", "189", "190", "191", "192", "193", "194", "195", "196", "197", "77", "198", "199", "200", "201", "202", "203", "204", "205", "147",
+      "206", "207", "208", "209", "210", "211", "212", "213", "214", "215", "216", "217", "218", "219", "220", "221", "222", "223", "224", "225",
+      "226", "227", "228", "229", "230", "231", "232", "233", "234", "235", "236", "237", "238", "239", "29", "240", "241", "242", "243", "244",
+      "245", "246", "247", "248", "249", "250", "120", "251", "252", "253", "254", "255", "256", "257", "258", "259", "260", "261", "262", "263",
+      "264", "265", "266", "267", "268", "269", "270", "271", "272", "273", "274", "275", "276", "277", "278", "279", "91", "280", "281", "282",
+      "283", "284", "285", "161", "286", "287", "288", "289", "290", "291", "292", "293", "294", "295", "296", "297", "298", "299", "300", "301",
+      "302", "303", "40", "304", "305", "306", "307", "308", "309", "310", "311", "312", "313", "314", "315", "316", "317", "129", "318", "319",
+      "320", "321", "322"
+    ],
+    "panther": [
+      "Panther_parking_Lorriane", "Panther_lodging_Cora", "Panther_office_Hannah", "Panther_lodging_Hattie",
+      "Panther_education_Teofila", "Panther_education_Jerome", "Panther_retail_Felix", "Panther_parking_Asia",
+      "Panther_education_Misty", "Panther_retail_Gilbert", "Panther_office_Catherine", "Panther_education_Tina",
+      "Panther_education_Janis", "Panther_office_Patti", "Panther_retail_Romeo", "Panther_office_Lauretta",
+      "Panther_parking_Alaina", "Panther_office_Valarie", "Panther_lodging_Blaine", "Panther_office_Karla",
+      "Panther_education_Quintin", "Panther_assembly_Pamella", "Panther_office_Graham", "Panther_office_Larry",
+      "Panther_lodging_Jorge", "Panther_education_Violet", "Panther_lodging_Edison", "Panther_office_Ruthie",
+      "Panther_lodging_Awilda", "Panther_lodging_Gale", "Panther_education_Edna", "Panther_lodging_Kara"
+    ]
+  },
+  "tasks": {
+    "covid_deaths_D_short": {
+      "directory": "covid_deaths", "horizon": 30, "season": 1, "test_rolls": 1,
+      "coverage": {"task": [1064, 81928], "mixed": [1064, 81928], "test": [266, 48412]},
+      "score_coverage": [7980, 36, 0],
+      "groups": [{"items": {"prefix": "T", "start": 1, "count": 266}, "first": {"task": 32, "mixed": 32, "test": 182}}]
+    },
+    "electricity_H_medium": {
+      "directory": "electricity/H", "horizon": 480, "season": 24, "test_rolls": 8,
+      "coverage": {"task": [1476, 755712], "mixed": [1476, 755712], "test": [2960, 1515520]},
+      "score_coverage": [1420800, 0, 0],
+      "groups": [{"items": {"prefix": "MT_", "start": 1, "count": 370, "width": 3}, "first": {"task": 28824, "mixed": 28824, "test": 31224}}],
+      "excluded": {
+        "task": ["electricity_H_medium/MT_178/dim0/pos28824", "electricity_H_medium/MT_178/dim0/pos29304", "electricity_H_medium/MT_178/dim0/pos29784", "electricity_H_medium/MT_178/dim0/pos30264"],
+        "mixed": ["electricity_H_medium/MT_178/dim0/pos28824", "electricity_H_medium/MT_178/dim0/pos29304", "electricity_H_medium/MT_178/dim0/pos29784", "electricity_H_medium/MT_178/dim0/pos30264"]
+      }
+    },
+    "loop_seattle_5T_medium": {
+      "directory": "LOOP_SEATTLE/5T", "horizon": 480, "season": 288, "test_rolls": 20,
+      "coverage": {"task": [1292, 661504], "mixed": [1292, 661504], "test": [6460, 3307520]},
+      "score_coverage": [3100800, 0, 0],
+      "groups": [{"items": "loop_seattle", "first": {"task": 93120, "mixed": 85920, "test": 95520}}]
+    },
+    "m4_hourly_H_short": {
+      "directory": "m4_hourly", "horizon": 48, "season": 24, "test_rolls": 1,
+      "coverage": {"task": [1656, 838408], "mixed": [1656, 838408], "test": [414, 211968]},
+      "score_coverage": [19872, 0, 0],
+      "groups": [
+        {"items": {"prefix": "", "start": 0, "count": 169}, "first": {"task": 460, "mixed": 460, "test": 700}},
+        {"items": {"prefix": "", "start": 169, "count": 245}, "first": {"task": 720, "mixed": 720, "test": 960}}
+      ]
+    },
+    "solar_10T_medium": {
+      "directory": "solar/10T", "horizon": 480, "season": 144, "test_rolls": 11,
+      "coverage": {"task": [548, 280576], "mixed": [548, 280576], "test": [1507, 771584]},
+      "score_coverage": [723360, 0, 0],
+      "groups": [{"items": {"prefix": "item_", "start": 0, "count": 137}, "first": {"task": 44880, "mixed": 42000, "test": 47280}}]
+    }
+  },
+  "sources": {
+    "D_30": {
+      "directory": "bitcoin_with_missing", "horizon": 30, "coverage": {"source": [68, 34816]},
+      "groups": [{
+        "items": [
+          "difficulty", "sent_addresses", "send_usd", "market_cap", "confirmation_time", "transactions",
+          "median_transaction_size", "mining_profitability", "fee_reward", "top_100_percent",
+          "median_transaction_value", "av_transaction_value", "block_size", "hashrate",
+          "active_addresses", "google_trends", "tweets", "price"
+        ],
+        "first": {"source": 4431}
+      }],
+      "excluded": {
+        "source": [
+          "source_fit-bitcoin_with_missing-D_30/hashrate/dim0/pos4431",
+          "source_fit-bitcoin_with_missing-D_30/hashrate/dim0/pos4461",
+          "source_fit-bitcoin_with_missing-D_30/hashrate/dim0/pos4491",
+          "source_fit-bitcoin_with_missing-D_30/hashrate/dim0/pos4521"
+        ]
+      }
+    },
+    "H_48": {
+      "directory": "bdg-2_panther", "horizon": 48, "coverage": {"source": [128, 65536]},
+      "groups": [{"items": "panther", "first": {"source": 8568}}]
+    },
+    "H_480": {
+      "directory": "bdg-2_panther", "horizon": 480, "coverage": {"source": [128, 65536]},
+      "groups": [{"items": "panther", "first": {"source": 6840}}]
+    },
+    "5T_480": {
+      "directory": "PEMS03", "horizon": 480, "coverage": {"source": [128, 65536]},
+      "groups": [{
+        "items": [
+          "313344", "313349", "313438", "313450", "313487", "313493", "313512", "313551",
+          "313552", "317752", "313658", "317814", "317815", "317842", "317843", "317852",
+          "317853", "315804", "317861", "317862", "313772", "317869", "315822", "317870",
+          "315823", "315824", "315826", "315827", "315828", "315825", "315830", "315831"
+        ],
+        "first": {"source": 24288}
+      }]
+    },
+    "10T_480": {
+      "directory": "kdd2022", "horizon": 480, "coverage": {"source": [128, 65536]},
+      "groups": [
+        {"items": ["1"], "first": {"source": 33359}},
+        {"items": {"prefix": "", "start": 2, "count": 31}, "first": {"source": 33360}}
+      ]
+    }
+  }
+}

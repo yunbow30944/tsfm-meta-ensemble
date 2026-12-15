@@ -1,0 +1,37 @@
+{
+  "dataset": "Salesforce/GiftEval",
+  "dataset_revision": "30841734ac5cfddbd0c3bad6d09d2b6b32becbb0",
+  "budget": 10,
+  "quantiles": [0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9],
+  "seeds": [2021, 2022, 2023],
+  "fit_roles": {
+    "task": {
+      "covid_deaths_D_short": 30,
+      "electricity_H_medium": 480,
+      "loop_seattle_5T_medium": 480,
+      "m4_hourly_H_short": 48,
+      "solar_10T_medium": 480
+    },
+    "mixed": {
+      "covid_deaths_D_short": 30,
+      "electricity_H_medium": 480,
+      "loop_seattle_5T_medium": 480,
+      "m4_hourly_H_short": 48,
+      "solar_10T_medium": 480
+    },
+    "source": {
+      "D_30": 30,
+      "H_48": 48,
+      "H_480": 480,
+      "5T_480": 480,
+      "10T_480": 480
+    }
+  },
+  "eval_tasks": {
+    "covid_deaths_D_short": {"horizon": 30, "windows": 266, "frequency": "D", "seasonality": 1, "source_key": "D_30"},
+    "electricity_H_medium": {"horizon": 480, "windows": 2960, "frequency": "h", "seasonality": 24, "source_key": "H_480"},
+    "loop_seattle_5T_medium": {"horizon": 480, "windows": 6460, "frequency": "5min", "seasonality": 288, "source_key": "5T_480"},
+    "m4_hourly_H_short": {"horizon": 48, "windows": 414, "frequency": "h", "seasonality": 24, "source_key": "H_48"},
+    "solar_10T_medium": {"horizon": 480, "windows": 1507, "frequency": "10min", "seasonality": 144, "source_key": "10T_480"}
+  }
+}

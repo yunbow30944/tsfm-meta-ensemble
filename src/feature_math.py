@@ -1,0 +1,8 @@
+OLD_NAMES = """
+mean std min max skewness kurtosis autocorrelation_mean stationarity
+rate_of_change_mean rate_of_change_std autoreg_coef_mean residual_std_mean
+frequency_mean frequency_peak spectral_entropy spectral_variation spectral_skewness
+spectral_kurtosis covariance_mean covariance_max covariance_min covariance_std
+log_history_scale log_abs_mean zero_share log_context_length log_horizon
+horizon_context_ratio half_std_ratio last_z
+""".split()

@@ -1,0 +1,16 @@
+.DS_Store
+__pycache__/
+.venv*/
+.model-envs/
+.pytest_cache/
+/runs/
+/data/
+/banks/
+*.arrow
+*.safetensors
+*.ckpt
+*.pt
+*.pth
+*.npz
+*.npy
+*.so

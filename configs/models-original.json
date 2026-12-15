@@ -1,0 +1,54 @@
+{
+  "models": [
+    {
+      "id": "amazon/chronos-3-large",
+      "revision": "7145d9f8c5e26d06b13dd03a26cb3276e22be9f6",
+      "license": "Apache-2.0"
+    },
+    {
+      "id": "mistralai/Timestral-209M",
+      "revision": "9874d252ab0aae16f7f7c999f98f98d6ad7d8365",
+      "license": "Modified MIT"
+    },
+    {
+      "id": "theforecastingcompany/t0-gamma",
+      "revision": "e08aee083778f1f32da4974c0a34276776a35c52",
+      "license": "Apache-2.0"
+    },
+    {
+      "id": "abel-lab/Simons-297M",
+      "revision": "335dc22e4ce26ca0a8bc567de9e93dbb1bd2ce3a",
+      "license": "OpenMDW-1.1"
+    },
+    {
+      "id": "Tafsut-FM/tafsut-gift",
+      "revision": "933abb720d56475cd25e4abafec625aaf79b3435",
+      "license": "MIT"
+    },
+    {
+      "id": "anishsaha/iAmTime-base-forecast",
+      "revision": "05d3b6f2469945e4da13a5f6d831ce9f9102077e",
+      "license": "Apache-2.0"
+    },
+    {
+      "id": "ibm-granite/granite-timeseries-patchtst-fm-r2",
+      "revision": "b125275f9204d37cbb81fe47b9cf5e08a521e829",
+      "license": "OpenMDW-1.0 OR Apache-2.0"
+    },
+    {
+      "id": "NX-AI/TiRex-2-gifteval-pretrain",
+      "revision": "54f88ac06ccfba9fe3e727aa8856b39775481f0f",
+      "license": "Apache-2.0"
+    },
+    {
+      "id": "Datadog/Toto-2.0-2.5B",
+      "revision": "51a2812bbe449437c01b79c0e425ed578f335f5b",
+      "license": "Apache-2.0"
+    },
+    {
+      "id": "paris-noah/Tabby-Pretrain",
+      "revision": "b26c277bf96087712ea3ae65740947ffe276ae61",
+      "license": "CC-BY-NC-4.0"
+    }
+  ]
+}
